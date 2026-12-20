@@ -84,3 +84,12 @@ Other commands: `npm run build` (production build into `dist/`), `npm run previe
 ## 6. Project structure and explanations
 
 See `docs/FILE_GUIDE.md` for every file: its purpose and what it connects to.
+
+## 7. Key Features
+
+- User registration and login.
+- Create, edit, and delete lost and found posts.
+- Upload photos of lost and found items.
+- Resolve posts when an item is found.
+- Demo mode and Supabase live mode.
+- Responsive interface for users.
