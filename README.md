@@ -1,13 +1,17 @@
 # Lost and Found Management System
 
+Project Discription
+
+The Lost and Found Management System is a web-based application that helps users report and manage lost and found items. Users can create posts, upload item photos, browse reported items, and update the status of items when they are found. The system aims to make it easier for people to reconnect with their lost belongings.
+#=====================================================
+
 React + Vite + JavaScript (JSX) + Tailwind CSS + React Router + Lucide icons + Supabase client.
 
 Two modes:
 
-| Mode                    | When                                                      | What happens                                                                                                                                                |
-| ----------------------- | --------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Demo mode** (default) | `.env` has no Supabase keys                               | Everything runs in your browser. Users, posts and photos are saved in **localStorage only**. **Nothing is saved to Supabase.** A yellow banner reminds you. |
-| **Live mode**           | `.env` has `VITE_SUPABASE_URL` + `VITE_SUPABASE_ANON_KEY` | Real Supabase Auth, PostgreSQL, Storage and Realtime.                                                                                                       |
+| Mode | When | What happens || ----------------------- | | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Demo mode** (default) | `.env` has no Supabase keys | Everything runs in your browser. Users, posts and photos are saved in **localStorage only**. **Nothing is saved to Supabase.** A yellow banner reminds you. |
+| **Live mode** | `.env` has `VITE_SUPABASE_URL` + `VITE_SUPABASE_ANON_KEY` | Real Supabase Auth, PostgreSQL, Storage and Realtime. |
 
 ---
 
